@@ -14,6 +14,7 @@ I aim to become a skilled and innovative engineer in computer science and AI.
 - [bv003.me](https://github.com/BV003/bv003.me) My personal blog.
 
 #### Study Demo
+- [ai-text-detect-rewrite](https://github.com/BV003/ai-text-detect-rewrite)
 - [TinyNCCL](https://github.com/BV003/TinyNCCL)
 I do this project for learning about NCCL and Distributed system.
 - [Habit-Builders](https://github.com/BV003/Habit-Builders)
